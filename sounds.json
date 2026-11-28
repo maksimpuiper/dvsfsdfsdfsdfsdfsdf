@@ -1,0 +1,5 @@
+{
+  "dance_theme": {
+    "sounds": [ { "name": "cowportal:dance_theme", "stream": true } ]
+  }
+}

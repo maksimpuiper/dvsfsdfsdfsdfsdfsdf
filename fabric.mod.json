@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cowportal",
+  "version": "${version}",
+  "name": "Cow Portal Show",
+  "description": "A giant magical portal, a dancing giant cow and a custom soundtrack.",
+  "authors": ["Max"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["com.max.cowportal.CowPortalMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
